@@ -41,7 +41,7 @@
     "tsx": "^4.0.0",
     "typescript": "5.2.2",
     "vitest": "0.34.6",
-    "zod": "3.22.4"
+    "zod": "3.22.3"
   },
   "dependencies": {
     "alge": "0.8.1"
