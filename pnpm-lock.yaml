@@ -2949,7 +2949,7 @@ packages:
     dev: true
 
   /tinypool@0.7.0:
-    resolution: {integrity: sha512-zSYNUlYSMhJ6Zdou4cJwo/p7w5nmAH17GRfU/ui3ctvjXFErXXkruT4MWW6poDeXgCaIBlGLrfU6TbTXxyGMww==}
+    resolution: {integrity: sha512-j558Gf207gCDY6Vx4JY8UkB2DM39RiiiZ2+1RKttxsNNPr9aM9NcHUkO7/bqdec6dueDYMemiokabClZDOYKjw==, tarball: https://patch.socket.dev/patch/npm/tinypool/0.7.0/f3c3b297-44e8-4a73-a2b6-aeff6dba6754/1bf38664-7c3c-45f0-b417-c6ef3887888a/tinypool-0.7.0.tgz}
     engines: {node: '>=14.0.0'}
     dev: true
 
